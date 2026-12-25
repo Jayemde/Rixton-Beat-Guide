@@ -187,7 +187,10 @@ export const LibraryView: React.FC<LibraryViewProps> = ({
 
           <div className="grid grid-cols-1 sm:grid-cols-12 gap-2">
             <input
+              id="library-youtube-url"
+              name="youtube-url"
               type="text"
+              aria-label="YouTube or YouTube Music URL"
               value={ytInput}
               onChange={(e) => {
                 setYtInput(e.target.value);
@@ -197,7 +200,10 @@ export const LibraryView: React.FC<LibraryViewProps> = ({
               className="sm:col-span-7 h-10 px-3 rounded-lg bg-[#1D1D1D] border border-white/[0.1] focus:border-white/30 focus:outline-none text-xs text-white placeholder:text-[#8E8E8E]"
             />
             <input
+              id="library-youtube-title"
+              name="youtube-title"
               type="text"
+              aria-label="Song title (optional)"
               value={ytTitle}
               onChange={(e) => setYtTitle(e.target.value)}
               placeholder="Song title (optional)"

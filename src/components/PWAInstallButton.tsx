@@ -208,6 +208,8 @@ export const PWAInstallButton: React.FC<PWAInstallButtonProps> = ({ variant = 'c
               {appUrl && (
                 <div className="flex items-center gap-2 pt-1">
                   <input
+                    id="pwa-app-url"
+                    name="app-url"
                     type="text"
                     readOnly
                     value={appUrl}

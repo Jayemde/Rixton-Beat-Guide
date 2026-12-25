@@ -16,7 +16,6 @@ import {
   TrackGenre,
 } from '../types/drum';
 import { AlbumArt } from './AlbumArt';
-import { PWAInstallButton } from './PWAInstallButton';
 
 interface HomeFeedViewProps {
   songs: SongTrack[];
@@ -152,7 +151,10 @@ export const HomeFeedView: React.FC<HomeFeedViewProps> = ({
               aria-hidden="true"
             />
             <input
+              id="youtube-search-input"
+              name="youtube-search"
               type="text"
+              aria-label="Search YouTube Music or paste a YouTube URL"
               value={query}
               onChange={(e) => {
                 setQuery(e.target.value);
@@ -262,7 +264,6 @@ export const HomeFeedView: React.FC<HomeFeedViewProps> = ({
               );
             })}
           </div>
-          <PWAInstallButton variant="compact" />
         </div>
       </div>
 

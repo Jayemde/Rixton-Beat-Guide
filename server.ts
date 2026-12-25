@@ -237,7 +237,7 @@ async function startServer() {
     const vite = await createViteServer({
       server: {
         middlewareMode: true,
-        hmr: { server: httpServer },
+        ws: { server: httpServer },
       },
       appType: 'spa',
     });

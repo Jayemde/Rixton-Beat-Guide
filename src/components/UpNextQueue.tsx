@@ -95,7 +95,10 @@ export const UpNextQueue: React.FC<UpNextQueueProps> = ({
       <div className="p-3 border-b border-white/[0.06] space-y-2 bg-[#0D0D0D]">
         <form onSubmit={handleSubmit} className="flex items-center gap-1.5">
           <input
+            id="queue-youtube-url"
+            name="queue-youtube-url"
             type="text"
+            aria-label="Paste YouTube Music link"
             value={ytLink}
             onChange={(e) => {
               setYtLink(e.target.value);
