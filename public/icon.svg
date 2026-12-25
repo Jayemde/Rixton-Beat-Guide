@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="112" fill="#030303" />
+  <circle cx="256" cy="256" r="184" fill="#121212" stroke="#FF0033" stroke-width="24" />
+  <circle cx="256" cy="256" r="134" fill="#FF0033" />
+  <polygon points="228,196 228,316 326,256" fill="#FFFFFF" />
+  <!-- 7 Rixton pad accents around the top & bottom arcs -->
+  <circle cx="152" cy="144" r="16" fill="#F97316" />
+  <circle cx="256" cy="100" r="16" fill="#C4B5FD" />
+  <circle cx="360" cy="144" r="16" fill="#EF4444" />
+  <circle cx="116" cy="316" r="15" fill="#EC4899" />
+  <circle cx="204" cy="400" r="15" fill="#FACC15" />
+  <circle cx="308" cy="400" r="15" fill="#38BDF8" />
+  <circle cx="396" cy="316" r="15" fill="#22C55E" />
+</svg>

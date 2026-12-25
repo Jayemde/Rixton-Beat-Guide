@@ -1,0 +1,6 @@
+{
+  "name": "Rixton Beat Guide",
+  "description": "Interactive guided drumming coach and multi-touch mobile drum kit tailored to the Rixton 7-pad roll-up electronic drum kit, with local audio and MIDI song importing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
