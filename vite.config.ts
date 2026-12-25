@@ -8,7 +8,10 @@ import {VitePWA} from 'vite-plugin-pwa';
 export default defineConfig(() => {
   return {
     plugins: [
-      react(),
+      react({
+        // Prevent Fast Refresh preamble errors when a dev service worker serves cached HTML
+        refreshExclude: /.*/,
+      }),
       tailwindcss(),
       VitePWA({
         registerType: 'autoUpdate',
@@ -87,6 +90,7 @@ export default defineConfig(() => {
         devOptions: {
           enabled: true,
           type: 'module',
+          navigateFallbackAllowlist: [/^\/__pwa_dev_fallback__$/],
         },
       }),
       // Copies src/assets into dist/ so root-relative URLs like
